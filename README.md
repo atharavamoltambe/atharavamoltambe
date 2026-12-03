@@ -49,8 +49,6 @@
   Farmer-support platform featuring smart irrigation scheduling, AI-driven crop advisory, sowing recommendations, and a community network. Built backend services with **Python/FastAPI** connected through **REST APIs**.
 - **[Scam Shield](https://github.com/atharavamoltambe/ScamShield)**  
   Fraud-detection tool built on a **Retrieval-Augmented Generation (RAG)** architecture to flag suspicious messages and content, backed by **Python/FastAPI** and a grounded retrieval pipeline.
-- **[Incident Response Agent](https://github.com/atharavamoltambe/Incident-response-agent-)**  
-  Agentic AI solution concept utilizing historical IT error logs and prior incidents to investigate recurring system issues, cross-reference past resolutions, and suggest or automate troubleshooting.
 
 ---
 
