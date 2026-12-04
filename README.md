@@ -45,7 +45,7 @@
 
 ### 🚀 Featured Projects
 
-- **[Beej2Bajar](https://github.com/atharavamoltambe/Beej2Bazaar)**  
+- **[AgriNex](https://github.com/atharavamoltambe/Beej2Bazaar)**  
   Farmer-support platform featuring smart irrigation scheduling, AI-driven crop advisory, sowing recommendations, and a community network. Built backend services with **Python/FastAPI** connected through **REST APIs**.
 - **[Scam Shield](https://github.com/atharavamoltambe/ScamShield)**  
   Fraud-detection tool built on a **Retrieval-Augmented Generation (RAG)** architecture to flag suspicious messages and content, backed by **Python/FastAPI** and a grounded retrieval pipeline.
